@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>MadMaxCat RPG — Complete</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header><h1>MadMaxCat — Epic Complete Edition</h1></header>
+<main>
+  <section id="game-area">
+    <canvas id="game" width="900" height="560"></canvas>
+    <div id="hud">
+      <div id="stats">
+        <div id="hp">❤ 100</div>
+        <div id="energy">⚡ 100</div>
+        <div id="xp">★ Lv 1 (0/100)</div>
+        <div id="coins"><img src="assets/coin.png"/> 0</div>
+      </div>
+      <div id="action-buttons">
+        <button id="btn-roar">Rugir</button>
+        <button id="btn-scratch">Arañar</button>
+      </div>
+      <div id="notif" class="hidden"></div>
+    </div>
+  </section>
+  <aside id="menus">
+    <div class="menu" id="inventoryMenu"><h2>Inventario</h2><div id="inventoryList"></div></div>
+    <div class="menu" id="equipmentMenu"><h2>Equipamiento / Skins</h2><div id="skinsList"></div><h3>Preview</h3><div id="preview"></div><h3>Equipado</h3><div id="equipped">Ninguno</div></div>
+    <div class="menu" id="shopMenu"><h2>Tienda</h2><div id="shopList"></div></div>
+    <div class="menu" id="questMenu"><h2>Misiones</h2><div id="questList"></div></div>
+    <div class="menu" id="bossMenu"><h2>Jefes</h2><div id="bossList"></div></div>
+    <div class="menu" id="leadMenu"><h2>Ranking Global</h2><div id="leadList"></div><button id="exportLB">Exportar (JSON)</button><button id="importLB">Importar JSON</button></div>
+  </aside>
+</main>
+<footer id="footer">MadMaxCat — Full Game</footer>
+<script src="firebase-config.example.js"></script>
+<script src="game_complete.js"></script>
+</body></html>
